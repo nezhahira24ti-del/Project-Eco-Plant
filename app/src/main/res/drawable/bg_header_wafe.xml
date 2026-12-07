@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="180dp"
+    android:viewportWidth="360"
+    android:viewportHeight="180">
+  <!-- Deep Smooth Wave Header Shape -->
+  <path
+      android:pathData="M0,0 L360,0 L360,130 C260,185 160,95 0,150 Z">
+    <aapt:attr name="android:fillColor">
+      <gradient
+          android:startX="180"
+          android:startY="0"
+          android:endX="180"
+          android:endY="180"
+          android:type="linear">
+        <item android:offset="0.0" android:color="#FF1F6D2D"/>
+        <item android:offset="1.0" android:color="#FF267D32"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+</vector>

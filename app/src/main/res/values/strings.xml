@@ -1,3 +1,18 @@
 <resources>
-    <string name="app_name">Nezhahira_3TIC</string>
+    <string name="app_name">EcoPlant</string>
+    <string name="welcome_title">Selamat Datang di EcoPlant</string>
+    <string name="welcome_subtitle">Kenali tanaman dan manfaatnya bagi lingkungan.</string>
+    <string name="login_title">EcoPlant</string>
+    <string name="login_subtitle">Mengenal Tanaman dan Manfaatnya bagi Lingkungan</string>
+    <string name="username_label">Username</string>
+    <string name="password_label">Password</string>
+    <string name="username_hint">Masukkan Username</string>
+    <string name="password_hint">Masukkan Password</string>
+    <string name="btn_login">Login</string>
+    <string name="register_prompt">Belum punya akun? Daftar</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_tanaman">Tanaman</string>
+    <string name="nav_favorit">Favorit</string>
+    <string name="nav_profil">Profil</string>
 </resources>

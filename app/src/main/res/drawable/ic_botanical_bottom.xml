@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="180"
+    android:viewportHeight="180">
+  <!-- Bottom Right Soft Botanical Branch -->
+  <path
+      android:fillColor="#C8E6C9"
+      android:pathData="M180,180 C120,160 80,110 60,50 C80,80 120,120 180,140 Z"/>
+  <path
+      android:fillColor="#A5D6A7"
+      android:pathData="M160,180 C120,140 100,90 90,40 C100,80 140,130 180,160 Z"/>
+  <path
+      android:fillColor="#81C784"
+      android:pathData="M180,130 C140,110 110,70 100,20 C115,60 150,95 180,110 Z"/>
+</vector>

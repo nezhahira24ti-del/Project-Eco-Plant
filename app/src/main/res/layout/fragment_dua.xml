@@ -3,15 +3,14 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F5F1E8"
-    android:orientation="vertical"
-    android:padding="20dp">
+    android:background="@color/bg_main"
+    android:orientation="vertical">
 
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Cara Merawat Tanaman"
-        android:textColor="#165E20"
+        android:text="Panduan Merawat Tanaman"
+        android:textColor="@color/text_dark"
         android:textSize="20sp"
         android:textStyle="bold" />
 
@@ -19,7 +18,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
-        app:cardBackgroundColor="#FFFFFF"
+        app:cardBackgroundColor="@color/card_bg"
         app:cardCornerRadius="12dp"
         app:cardElevation="2dp">
 
@@ -32,8 +31,8 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Pencahayaan Optimal"
-                android:textColor="#165E20"
+                android:text="Pencahayaan Sesuai Jenis"
+                android:textColor="@color/text_dark"
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
@@ -41,9 +40,9 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Letakkan tanaman di tempat dengan cahaya matahari yang cukup namun tidak langsung membakar daun."
-                android:textColor="#555555"
-                android:textSize="14sp" />
+                android:text="Letakkan tanaman di lokasi sesuai kebutuhan intensitas cahaya matahari (indirect sunlight untuk indoor)."
+                android:textColor="@color/text_muted"
+                android:textSize="13sp" />
 
         </LinearLayout>
     </androidx.cardview.widget.CardView>
@@ -52,7 +51,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
-        app:cardBackgroundColor="#FFFFFF"
+        app:cardBackgroundColor="@color/card_bg"
         app:cardCornerRadius="12dp"
         app:cardElevation="2dp">
 
@@ -65,8 +64,8 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Penyiraman Teratur"
-                android:textColor="#165E20"
+                android:text="Penyiraman &amp; Pemupukan"
+                android:textColor="@color/text_dark"
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
@@ -74,9 +73,9 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Siram tanaman 1-2 kali seminggu atau saat media tanam mulai terasa kering."
-                android:textColor="#555555"
-                android:textSize="14sp" />
+                android:text="Siram tanaman secara teratur ketika media tanam mulai terasa kering dan berikan pupuk organik secara berkala."
+                android:textColor="@color/text_muted"
+                android:textSize="13sp" />
 
         </LinearLayout>
     </androidx.cardview.widget.CardView>

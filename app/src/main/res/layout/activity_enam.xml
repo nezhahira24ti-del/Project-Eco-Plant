@@ -5,17 +5,17 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#E8F5E9"
+    android:background="@color/bg_main"
     android:orientation="vertical"
-    tools:context=".home.pertemuan_6.EnamActivity">
+    tools:context=".tips.TipsActivity">
 
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
-        android:background="#267D32"
+        android:background="@color/green_primary_dark"
         app:title="Tips &amp; Perawatan Tanaman"
-        app:titleTextColor="#FFFFFF" />
+        app:titleTextColor="@color/white" />
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -26,30 +26,36 @@
 
         <Button
             android:id="@+id/btnFrag1"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginEnd="4dp"
-            android:backgroundTint="#267D32"
+            android:layout_weight="1"
+            android:backgroundTint="@color/green_primary"
             android:text="Manfaat"
-            android:textColor="#FFFFFF" />
+            android:textColor="@color/white"
+            app:cornerRadius="8dp" />
 
         <Button
             android:id="@+id/btnFrag2"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="4dp"
-            android:backgroundTint="#267D32"
+            android:layout_weight="1"
+            android:backgroundTint="@color/green_primary"
             android:text="Perawatan"
-            android:textColor="#FFFFFF" />
+            android:textColor="@color/white"
+            app:cornerRadius="8dp" />
 
         <Button
             android:id="@+id/btnFrag3"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="4dp"
-            android:backgroundTint="#267D32"
+            android:layout_weight="1"
+            android:backgroundTint="@color/green_primary"
             android:text="Edukasi"
-            android:textColor="#FFFFFF" />
+            android:textColor="@color/white"
+            app:cornerRadius="8dp" />
 
     </LinearLayout>
 
